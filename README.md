@@ -28,8 +28,8 @@ A full-stack Human Capital Management platform with role-based access (Admin, HR
 
 ## 📫 How to Reach Me
 
-- GitHub: [@aimen69-khan](https://github.com/aimen69-khan)
-- Email: your-email@example.com
+- GitHub: https://github.com/aimen69-khan
+- Email: aimen69khan@gmail.com
 
 ## 📊 GitHub Stats
 
